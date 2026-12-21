@@ -1,0 +1,14 @@
+policy:
+  fail_on:
+    - severity: CRITICAL
+      exploitable: true
+    - severity: CRITICAL
+      exploitable: unknown
+      max_age_days: 0
+  warn_on:
+    - severity: MEDIUM
+    - severity: LOW
+  ignore:
+    - cve_id: CVE-2023-XXXXX
+      reason: "Temporary accepted risk pending upstream patch"
+      expires: 2027-01-21
